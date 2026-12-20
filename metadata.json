@@ -1,0 +1,6 @@
+{
+  "name": "Zariya Beauty",
+  "description": "Luxury Indian cosmetics and botanical skincare storefront featuring Kashmiri saffron rituals, couture makeup, product detail views, shopping bag checkout, brand heritage concierge, and Zariya Privé membership.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
